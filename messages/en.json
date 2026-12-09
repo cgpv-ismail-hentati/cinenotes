@@ -1,0 +1,109 @@
+{
+  "menu": {
+    "films": "Movie list",
+    "ajouter": "Add a movie"
+  },
+  "erreurs": {
+    "titre": "The title must be between 2 and 200 characters.",
+    "realisateur": "The director must be between 2 and 100 characters.",
+    "genre": "The selected genre is not valid.",
+    "annee": "The year must be between 1888 and 2026.",
+    "duree": "The length must be between 1 and 200 minutes.",
+    "dateSortie": "The release date is not valid."
+  },
+  "erreursCritique": {
+    "auteur": "The name must be between 2 and 100 characters.",
+    "note": "The rating must be between 1 and 10.",
+    "commentaire": "The comment must not exceed 500 characters.",
+    "dateRequise": "The viewing date is required.",
+    "dateInvalide": "The viewing date is not valid.",
+    "dateFuture": "The viewing date cannot be in the future.",
+    "film": "This movie does not exist."
+  },
+  "formFilm": {
+    "retour": "Back to the movie list",
+    "titreAjout": "Add a movie",
+    "titre": "Title",
+    "realisateur": "Director",
+    "genre": "Genre",
+    "choisirGenre": "-- Choose a genre --",
+    "annee": "Year",
+    "duree": "Length (minutes)",
+    "dateSortie": "Release date (optional)",
+    "ajouter": "Add",
+    "ajoutEnCours": "Adding...",
+    "ajoute": "Movie added!"
+  },
+  "formcritique": {
+    "nom": "Your name",
+    "note": "Rating (1 to 10)",
+    "commentaire": "Comment (optional)",
+    "date": "Viewing date",
+    "ajouter": "Add review",
+    "ajoutEnCours": "Adding..."
+  },
+  "critique": {
+    "retour": "Back to the movie",
+    "titre": "Review of {titre}",
+    "chargement": "Loading movie..."
+  },
+  "formmodifier": {
+    "titre": "Title:",
+    "realisateur": "Director:",
+    "genre": "Genre:",
+    "optionoption": "-- Choose a genre --",
+    "annee": "Year:",
+    "duree": "Length:",
+    "datesortie": "Release date:",
+    "modifierbtn": "Save",
+    "modificationencours": "Saving..."
+  },
+  "modifier": {
+    "titre": "Edit the movie",
+    "retour": "Back to the movie",
+    "chargement": "Loading movie..."
+  },
+  "detail": {
+    "retour": "Back to movies",
+    "chargement": "Loading movie...",
+    "sortiLe": "Released on {date}",
+    "moyenne": "Average: {moyenne} / 10",
+    "aucuneNote": "No rating",
+    "modifier": "Edit",
+    "supprimer": "Delete movie",
+    "nbCritiques": "{nombre, plural, =0 {No reviews} one {1 review} other {{nombre} reviews}}",
+    "ajouterCritique": "+ Add a review",
+    "aucuneCritique": "No reviews for this movie."
+  },
+  "genres": {
+    "Action": "Action",
+    "Animation": "Animation",
+    "Comédie": "Comedy",
+    "Drame": "Drama",
+    "Horreur": "Horror",
+    "Science-fiction": "Science fiction"
+  },
+  "films": {
+    "retour": "Back to home",
+    "titre": "Movie list",
+    "nbFilms": "{nombre, plural, =0 {No movies in the catalog} one {1 movie in the catalog} other {{nombre} movies in the catalog}}"
+  },
+  "accueil": {
+    "slogan": "Keep track of the movies you've watched and share your opinion.",
+    "voirFilms": "See the movies",
+    "ajouterFilm": "Add a movie",
+    "filmsTitre": "Your movies",
+    "filmsTexte": "Add, edit and delete the movies in your collection.",
+    "critiquesTitre": "Your reviews",
+    "critiquesTexte": "Give each movie a rating out of 10 and a comment.",
+    "moyenneTitre": "The average",
+    "moyenneTexte": "See the best-rated movies at a glance."
+  },
+  "carteFilm": {
+    "supprimer": "Delete"
+  },
+  "carteCritique": {
+    "vuLe": "Watched on {date}",
+    "supprimer": "Delete"
+  }
+}

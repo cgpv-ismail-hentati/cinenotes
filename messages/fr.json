@@ -1,0 +1,109 @@
+{
+  "menu": {
+    "films": "Liste des films",
+    "ajouter": "Ajouter un film"
+  },
+  "erreursCritique": {
+    "auteur": "Le nom doit contenir entre 2 et 100 caractères.",
+    "note": "La note doit être entre 1 et 10.",
+    "commentaire": "Le commentaire ne doit pas dépasser 500 caractères.",
+    "dateRequise": "La date de visionnement est requise.",
+    "dateInvalide": "La date de visionnement n'est pas valide.",
+    "dateFuture": "La date de visionnement ne peut pas être dans le futur.",
+    "film": "Ce film n'existe pas."
+  },
+  "formcritique": {
+    "nom": "Votre nom",
+    "note": "Note (1 à 10)",
+    "commentaire": "Commentaire (optionnel)",
+    "date": "Date de visionnement",
+    "ajouter": "Ajouter la critique",
+    "ajoutEnCours": "Ajout en cours..."
+  },
+  "critique": {
+    "retour": "Retour au film",
+    "titre": "Critique de {titre}",
+    "chargement": "Chargement du film..."
+  },
+  "formmodifier": {
+    "titre": "Titre:",
+    "realisateur": "Réalisateur:",
+    "genre": "Genre:",
+    "optionoption": "-- Choisir un genre --",
+    "annee": "Année:",
+    "duree": "Durée:",
+    "datesortie": "La date de sortie:",
+    "modifierbtn": "Modifier",
+    "modificationencours": "Modification en cours"
+  },
+  "modifier": {
+    "titre": "Modifier un film",
+    "retour": "Retour au film",
+    "chargement": "Chargement du film..."
+  },
+  "detail": {
+    "retour": "Retour aux films",
+    "chargement": "Chargement du film...",
+    "sortiLe": "Sorti le {date}",
+    "moyenne": "Moyenne : {moyenne} / 10",
+    "aucuneNote": "Aucune note",
+    "modifier": "Modifier",
+    "supprimer": "Supprimer le film",
+    "nbCritiques": "{nombre, plural, =0 {Aucune critique} one {1 critique} other {{nombre} critiques}}",
+    "ajouterCritique": "+ Ajouter une critique",
+    "aucuneCritique": "Aucune critique pour ce film."
+  },
+  "genres": {
+    "Action": "Action",
+    "Animation": "Animation",
+    "Comédie": "Comédie",
+    "Drame": "Drame",
+    "Horreur": "Horreur",
+    "Science-fiction": "Science-fiction"
+  },
+  "formFilm": {
+    "retour": "Retour à la liste des films",
+    "titreAjout": "Ajouter un film",
+    "titre": "Titre",
+    "realisateur": "Réalisateur",
+    "genre": "Genre",
+    "choisirGenre": "-- Choisir un genre --",
+    "annee": "Année",
+    "duree": "Durée (minutes)",
+    "dateSortie": "Date de sortie (optionnelle)",
+    "ajouter": "Ajouter",
+    "ajoutEnCours": "Ajout en cours...",
+    "ajoute": "Film ajouté!"
+  },
+  "erreurs": {
+    "titre": "Le titre doit contenir entre 2 et 200 caractères.",
+    "realisateur": "Le réalisateur doit contenir entre 2 et 100 caractères.",
+    "genre": "Le genre choisi n'est pas valide.",
+    "annee": "L'année doit être entre 1888 et 2026.",
+    "duree": "La durée doit être entre 1 et 200 minutes.",
+    "dateSortie": "La date de sortie n'est pas valide."
+  },
+  "films": {
+    "retour": "Retour à l'accueil",
+    "titre": "Liste des films",
+    "nbFilms": "{nombre, plural, =0 {Aucun film au catalogue} one {1 film au catalogue} other {{nombre} films au catalogue}}"
+  },
+  "accueil": {
+    "slogan": "Gardez la trace des films que vous avez vus et partagez votre avis.",
+    "voirFilms": "Voir les films",
+    "ajouterFilm": "Ajouter un film",
+    "filmsTitre": "Vos films",
+    "filmsTexte": "Ajoutez, modifiez et supprimez les films de votre collection.",
+    "critiquesTitre": "Vos critiques",
+    "critiquesTexte": "Donnez une note sur 10 et un commentaire à chaque film.",
+    "moyenneTitre": "La moyenne",
+    "moyenneTexte": "Voyez d'un coup d'œil les films les mieux notés."
+  },
+  "carteFilm": {
+    "supprimer": "Supprimer"
+  },
+  "carteCritique": {
+    "vuLe": "Vu le {date}",
+    "supprimer": "Supprimer"
+  }
+}
